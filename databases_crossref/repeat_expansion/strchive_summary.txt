@@ -1,0 +1,7 @@
+STRchive loci on GRCh38: 82; in MANE coding sequence: 35
+
+Coding loci overlapped by an LCR:
+  SEG_strict        29/35   missed: CEL, COMP, PLIN4, PRNP, VWA1, ZIC3
+  SEG_intermediate  31/35   missed: CEL, COMP, PLIN4, VWA1
+  CAST              34/35   missed: VWA1
+  fLPS_strict       34/35   missed: VWA1

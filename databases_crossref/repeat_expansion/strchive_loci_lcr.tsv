@@ -1,0 +1,83 @@
+locus_id	gene	disease	inheritance	mechanism	evidence	motif	location_in_gene	chrom	start0	end	benign_max	pathogenic_min	coding	protein_residues	encoded_run	lcr_SEG_strict	lcr_SEG_intermediate	lcr_CAST	lcr_fLPS_strict
+OPDM5_ABCD3	ABCD3	Oculopharyngodistal myopathy type 5	AD		Moderate	CCG	5' UTR	chr1	94418421	94418444	44.0	118.0	False						
+FRAXE_AFF2	AFF2	Intellectual developmental disorder, Fragile X intellectual disability	XR	LoF	Definitive	CCG	5' UTR	chrX	148500604	148500753	39.0	201.0	False						
+FRA2A_AFF3	AFF3	Intellectual disability associated with fragile site FRA2A	AD	LoF/methylation	Definitive	CGG	Intron 3	chr2	100104798	100104824	20.0	300.0	False						
+SBMA_AR	AR	Spinal and bulbar muscular atrophy, Kennedy Disease	XR	GoF	Definitive	CAG	Coding Exon 1	chrX	67545316	67545419	34.0	38.0	True	AR:57-91	polyQ (29/35)	SEG_strict|AR|58-91	SEG_intermediate|AR|58-91	CAST|AR|58-121	fLPS_strict|AR|58-91
+EIEE1_ARX	ARX	Early-infantile epileptic encephalopathy	XR	LoF	Definitive	GCN	Coding Exon 2, aa 110-115	chrX	25013649	25013697	16.0	17.0	True	ARX:100-115	polyA (16/16)	SEG_strict|ARX|100-119	SEG_intermediate|ARX|100-139	CAST|ARX|99-544	fLPS_strict|ARX|100-155
+PRTS_ARX	ARX	Partington syndrome	XR	LoF	Definitive	GCN	Coding Exon 2, aa 144-155	chrX	25013529	25013565	12.0	20.0	True	ARX:144-155	polyA (12/12)	SEG_strict|ARX|141-155	SEG_intermediate|ARX|141-155	CAST|ARX|99-544	fLPS_strict|ARX|100-155
+DRPLA_ATN1	ATN1	Dentatorubral-Pallidoluysian Atrophy	AD	GoF	Definitive	CAG	Coding Exon 5	chr12	6936716	6936775	35.0	48.0	True	ATN1:484-503	polyQ (19/20)	SEG_strict|ATN1|479-504	SEG_intermediate|ATN1|479-504	CAST|ATN1|2-781	fLPS_strict|ATN1|376-605
+SCA1_ATXN1	ATXN1	Spinocerebellar ataxia type 1	AD	GoF/LoF	Definitive	CAG	Coding Exon 8	chr6	16327633	16327724	35.0	39.0	True	ATXN1:196-226	polyQ (27/31)	SEG_strict|ATXN1|197-226	SEG_intermediate|ATXN1|197-226	CAST|ATXN1|188-226	fLPS_strict|ATXN1|197-225
+SCA10_ATXN10	ATXN10	Spinocerebellar ataxia type 10	AD	GoF	Definitive	ATTCT	Intron 9	chr22	45795354	45795424	32.0	800.0	False						
+SCA2_ATXN2	ATXN2	Spinocerebellar ataxia type 2	AD,AR	GoF/LoF	Definitive	CAG	Coding Exon 1	chr12	111598949	111599019	28.0	35.0	True	ATXN2:6-29	polyQ (23/24)	SEG_strict|ATXN2|6-28	SEG_intermediate|ATXN2|6-28	CAST|ATXN2|4-28	fLPS_strict|ATXN2|6-69
+SCA3_ATXN3	ATXN3	Spinocerebellar ataxia type 3/Machado-Joseph disease	AD	GoF	Definitive	CAG	Coding Exon 10	chr14	92071010	92071052	44.0	60.0	True	ATXN3:292-305	polyQ (13/14)	SEG_strict|ATXN3|291-305	SEG_intermediate|ATXN3|291-305	CAST|ATXN3|173-305	fLPS_strict|ATXN3|292-305
+SCA7_ATXN7	ATXN7	Spinocerebellar ataxia type 7	AD	GoF	Definitive	CAG	Coding Exon 1, 2, or 3 (depending on isoform)	chr3	63912684	63912715	27.0	37.0	True	ATXN7:29-39	polyQ (10/11)	SEG_strict|ATXN7|13-57	SEG_intermediate|ATXN7|13-57	CAST|ATXN7|16-65	fLPS_strict|ATXN7|30-55
+SCA8_ATXN8OS	ATXN8OS	Spinocerebellar ataxia type 8	AD	GoF	Definitive	CTG	Coding Exon 1, or 3' UTR depending on transcript	chr13	70139383	70139429	50.0	71.0	False						
+FRAXG_BCLAF3	BCLAF3	Neurodevelopmental disorder associated with fragile site FRAXG	XR	LoF	Provisional	CGG	5' UTR	chrX	19990922	19990973	23.0	482.0	False						
+SCA31_BEAN1	BEAN1	Spinocerebellar ataxia type 31	AD	GoF	Definitive	AATGG	Intron 4/4	chr16	66490396	66490466		110.0	False						
+FTDALS1_C9orf72	C9orf72	Frontotemporal dementia (FTD) and/or amyotrophic lateral sclerosis (ALS)	AD	GoF/LoF	Definitive	CCGGGG	Intron 1 or 5' UTR depending on transcript	chr9	27573484	27573546	23.0	31.0	False						
+SCA6_CACNA1A	CACNA1A	Spinocerebellar ataxia type 6	AD	GoF/LoF	Definitive	CAG	Coding, Last Exon: 47 or 48	chr19	13207858	13207898	18.0	21.0	True	CACNA1A:2312-2325	polyQ (13/14)	SEG_strict|CACNA1A|2313-2325	SEG_intermediate|CACNA1A|2313-2325	CAST|CACNA1A|1962-2325	fLPS_strict|CACNA1A|2227-2325
+JBS_CBL	CBL	Jacobsen syndrome (FRAX11B fragile site)	AD	Hypermethylation	Definitive	CGG	5' UTR	chr11	119206289	119206323	79.0	101.0	False						
+MODY8_CEL	CEL	Maturity-Onset Diabetes of the Young Type 8	AD	GoF	Provisional	ACGGGTGACTCCGGGGCCCCCCCGTGCCGCCC	Exon 11	chr9	133071177	133071737			True	CEL:559-745	polyP (63/187)			CAST|CEL|559-738	fLPS_strict|CEL|559-738
+DM2_CNBP	CNBP	Myotonic dystrophy type 2	AD	GoF	Definitive	CCTG	Intron 1	chr3	129172576	129172656	26.0	75.0	False						
+EDM1-PSACH_COMP	COMP	Multiple epiphyseal dysplasia, Pseudoachondroplasia	AD	LoF/GoF?	Definitive	ACG	Coding Exon 13	chr19	18786034	18786050	5.0	6.0	True	COMP:468-473	polyD (5/6)			CAST|COMP|297-518	fLPS_strict|COMP|458-518
+EPM_CSNK1E	CSNK1E	Progressive Myoclonic Epilepsy and Developmental and Epileptic Encephalopathy	AD	Unknown	Limited	CGG	Exon 1	chr22	38317282	38317375	48.0	745.0	False						
+EPM1_CSTB	CSTB	Progressive Myoclonic Epilepsy Type 1 (EPM1), a.k.a. Unverricht-Lundborg Disease (ULD)	AR	LoF	Definitive	CCCCGCCCCGCG	5' UTR	chr21	43776442	43776479	3.0	30.0	False						
+SCA37_DAB1	DAB1	Spinocerebellar ataxia type 37	AD	GoF	Strong	TTTCA	Intron 1 (most isoforms)	chr1	57367043	57367121	30.0	31.0	False						
+FRA12A_DIP2B	DIP2B	Intellectual developmental disorder, FRA12A type	AD	LoF	Disputed	CGG	5' UTR	chr12	50505001	50505024	23.0	273.0	False						
+DMD_DMD	DMD	Duchenne muscular dystrophy	XR	LoF	Refuted	AAG	Intron 62	chrX	31284557	31284605	33.0	59.0	False						
+DM1_DMPK	DMPK	Myotonic dystrophy type 1	AD	GoF	Definitive	CTG	3' UTR	chr19	45770204	45770266	34.0	50.0	False						
+RCPS_EIF4A3	EIF4A3	Richieri-Costa-Pereira syndrome	AR	LoF	Definitive	ACAGCGAGGTCGGCAGCGGC	5' UTR	chr17	80147009	80147139	12.0	14.0	False						
+SCA_EP400	EP400	Spinocerebellar ataxia	AD	Unknown	Provisional	CAG	Exon 47	chr12	132062524	132062611	39.0	71.0	True	EP400:2720-2748	polyQ (29/29)	SEG_strict|EP400|2720-2748	SEG_intermediate|EP400|2720-2748	CAST|EP400|2716-3108	fLPS_strict|EP400|2720-2752
+OPDM_FAM193B	FAM193B	Oculopharyngodistal myopathy	AD		Provisional	CGG	5' UTR	chr5	177554489	177554531	50.0	194.0	False						
+SCA27B_FGF14	FGF14	Spinocerebellar ataxia 27B	AD	LoF	Definitive	CTT	Intron 1	chr13	102161574	102161726	179.0	320.0	False						
+FXS_FMR1	FMR1	Fragile X syndrome (FXS), fragile X-associated tremor/ataxia syndrome (FXTAS), and fragile X-associated primary ovarian insufficiency FXPOI/POF1	XD	LoF/GoF	Definitive	CGG	5' UTR	chrX	147912049	147912111	44.0	201.0	False						
+BPES_FOXL2	FOXL2	Blepharophimosis, epicanthus inversus, and ptosis	AD,AR	GoF/LoF	Definitive	GCN	Coding Exon 1	chr3	138946019	138946062	14.0	15.0	True	FOXL2:221-235	polyA (14/15)	SEG_strict|FOXL2|221-243	SEG_intermediate|FOXL2|221-243	CAST|FOXL2|216-348	fLPS_strict|FOXL2|221-234
+FRDA_FXN	FXN	Friedreich ataxia	AR	LoF	Definitive	AAG	Intron 1	chr9	69037286	69037304	33.0	56.0	False						
+OPDM2_GIPC1	GIPC1	Oculopharyngodistal myopathy type 2	AD	LoF/GoF?	Definitive	CGG	5' UTR	chr19	14496041	14496075	32.0	73.0	False						
+GDPAG_GLS	GLS	Glutaminase deficiency	AR	LoF	Definitive	CAG	5' UTR	chr2	190880872	190880920	38.0	680.0	False						
+aFTLD-U_GOLGA8A	GOLGA8A	Atypical frontotemporal lobar degeneration with ubiquitinated inclusions (aFTLD-U)		Unknown	Provisional	AG		chr15	34419425	34419451		190.0	False						
+HFG_HOXA13-I	HOXA13	Hand-foot-genital syndrome 1	AD	LoF	Limited	GCN	Coding Exon 1	chr7	27199924	27199966	14.0	22.0	True	HOXA13:38-51	polyA (14/14)	SEG_strict|HOXA13|37-57	SEG_intermediate|HOXA13|37-84	CAST|HOXA13|37-229	fLPS_strict|HOXA13|38-160
+HFG_HOXA13-II	HOXA13	Hand-foot-genital syndrome 2	AD	LoF	Limited	GCN	Coding Exon 1	chr7	27199825	27199861	12.0	18.0	True	HOXA13:73-84	polyA (12/12)	SEG_strict|HOXA13|73-84	SEG_intermediate|HOXA13|37-84	CAST|HOXA13|37-229	fLPS_strict|HOXA13|38-160
+HFG_HOXA13-III	HOXA13	Hand-foot-genital syndrome 3	AD	LoF	Limited	GCN	Coding Exon 1	chr7	27199678	27199732	18.0	22.0	True	HOXA13:116-133	polyA (18/18)	SEG_strict|HOXA13|108-140	SEG_intermediate|HOXA13|98-150	CAST|HOXA13|37-229	fLPS_strict|HOXA13|38-160
+SPD1_HOXD13	HOXD13	Synpolydactyly 1	AD	GoF	Definitive	GCN	Coding Exon 1	chr2	176093058	176093103	15.0	22.0	True	HOXD13:57-71	polyA (15/15)	SEG_strict|HOXD13|57-71	SEG_intermediate|HOXD13|57-71	CAST|HOXD13|14-124	fLPS_strict|HOXD13|57-71
+HD_HTT	HTT	Huntington disease	AD	GoF/LoF	Definitive	CAG	Coding Exon 1	chr4	3074876	3074933	26.0	36.0	True	HTT:18-36	polyQ (19/19)	SEG_strict|HTT|18-76	SEG_intermediate|HTT|18-76	CAST|HTT|18-88	fLPS_strict|HTT|18-78
+HDL2_JPH3	JPH3	Huntington disease-like 2	AD	LoF/GoF	Definitive	CTG	Coding Exon 2	chr16	87604282	87604329	28.0	40.0	False						
+OPDM1_LRP12	LRP12	Oculopharyngodistal myopathy type 1	AD	GoF?	Strong	CGG	5' UTR	chr8	104588970	104588999	45.0	50.0	False						
+FAME3_MARCHF6	MARCHF6	Familial adult myoclonic epilepsy type 3	AD	Unknown	Definitive	TTTCA	Intron 1	chr5	10356343	10356411		650.0	False						
+CHNG3_MIR7-2	MIR7-2	Nongoitrous congenital hypothyroidism-3	AD	GoF	Strong	AAAC	Non-coding	chr15	88569433	88569452	4.0	3.0	False						
+ADTKD_MUC1	MUC1	Autosomal dominant tubulointerstitial kidney disease	AD	GoF	Definitive	ACACCAGGCCGGCCCCGGGCTCCACCGCCCCCCCCAGCCCACGGTGTCACCTCGGCCCCGG	Coding Exon 2	chr1	155188505	155192239			False						
+NME_NAXE	NAXE	NAXE-related mitochondrial encephalopathy	AR	LoF	Limited	CCGGG	5' UTR	chr1	156591765	156591783	7.0	200.0	False						
+ALS_NIPA1	NIPA1	Amyotrophic lateral sclerosis	AD		Disputed	CGG	Coding Exon 1/Intron 1 depending on transcript	chr15	22786677	22786703	10.0	11.0	True	NIPA1:8-16	polyA (9/9)	SEG_strict|NIPA1|4-16	SEG_intermediate|NIPA1|4-16	CAST|NIPA1|2-39	fLPS_strict|NIPA1|4-16
+SCA36_NOP56	NOP56	Spinocerebellar ataxia type 36	AD	GoF	Definitive	CCTGGG	Intron 1	chr20	2652732	2652757	14.0	650.0	False						
+NIID_NOTCH2NLC	NOTCH2NLC	Neuronal intranuclear inclusion disease, Alzheimer disease and parkinsonism phenotype, Oculopharyngodistal myopathy (OPDM) type 3, hereditary essential tremor type 6	AD	GoF	Definitive	CGG	5' UTR	chr1	149390802	149390842	37.0	66.0	True	NOTCH2NLC:6-19	polyG (13/14)	SEG_strict|NOTCH2NLC|6-18	SEG_intermediate|NOTCH2NLC|6-18	CAST|NOTCH2NLC|6-18	fLPS_strict|NOTCH2NLC|6-18
+OPML1_NUTM2B-AS1	NUTM2B-AS1	Oculopharyngeal myopathy with leukoencephalopathy 1	AD	GoF?	Moderate	CGG	Exon 1 of lncRNA (noncoding)	chr10	79826383	79826404	16.0	161.0	False						
+OPMD_PABPN1	PABPN1	Oculopharyngeal muscular dystrophy	AD,AR	GoF/LoF	Definitive	GCN	Coding Exon 1	chr14	23321472	23321503	10.0	12.0	True	PABPN1:2-12	polyA (10/11)	SEG_strict|PABPN1|2-16	SEG_intermediate|PABPN1|2-25	CAST|PABPN1|2-49	fLPS_strict|PABPN1|2-144
+CCHS_PHOX2B	PHOX2B	Congenital central hypoventilation syndrome	AD	LoF/GoF	Definitive	GCN	Coding Exon 3	chr4	41745972	41746032	20.0	26.0	True	PHOX2B:240-260	polyA (20/21)	SEG_strict|PHOX2B|239-268	SEG_intermediate|PHOX2B|209-279	CAST|PHOX2B|159-278	fLPS_strict|PHOX2B|192-290
+MRUPAV_PLIN4	PLIN4	Myopathy with Rimmed Ubiquitin-Positive Autophagic Vacuolation, PLIN4-Related Myopathy	AD	GoF	Moderate	AAAGGAACCATCCAGACCGGCGTGGACACCAGTAAGACTGTCCTAACAGGTACCAAGGACACCGTCTGTAGTGGGGTGACTGGTGCCATGAATGTGGCC	Coding Exon 3	chr19	4510727	4513659	31.0	37.0	True	PLIN4:101-1078	polyT (209/978)			CAST|PLIN4|30-1140	fLPS_strict|PLIN4|1018-1026;fLPS_strict|PLIN4|106-121;fLPS_strict|PLIN4|193-207;fLPS_strict|PLIN4|285-309;fLPS_strict|PLIN4|318-375;fLPS_strict|PLIN4|450-474;fLPS_strict|PLIN4|490-540;fLPS_strict|PLIN4|585-639;fLPS_strict|PLIN4|684-738;fLPS_strict|PLIN4|754-795;fLPS_strict|PLIN4|845-887;fLPS_strict|PLIN4|912-936
+CPEO_POLG	POLG	Progressive external ophthalmoplegia, Parkinson's disease			Disputed	CAG	Coding Exon 2	chr15	89333588	89333629	10.0		True	POLG:42-56;POLGARF:61-74	polyQ (13/15);polyA (13/14)	SEG_strict|POLGARF|57-80;SEG_strict|POLG|39-60	SEG_intermediate|POLGARF|57-89;SEG_intermediate|POLG|39-60	CAST|POLGARF|34-184;CAST|POLG|39-60	fLPS_strict|POLGARF|29-89;fLPS_strict|POLG|43-60
+SCA12_PPP2R2B	PPP2R2B	Spinocerebellar ataxia type 12	AD	GoF	Moderate	CAG	5' UTR	chr5	146878727	146878759	32.0	51.0	False						
+HSAN-VIII_PRDM12	PRDM12	Hereditary sensory and autonomic neuropathy type VIII	AR	LoF	Moderate	CCG	Coding Exon 5	chr9	130681605	130681641	14.0	18.0	True	PRDM12:347-359	polyA (12/13)	SEG_strict|PRDM12|335-364	SEG_intermediate|PRDM12|329-364	CAST|PRDM12|306-359	fLPS_strict|PRDM12|325-359
+CJD_PRNP	PRNP	Creutzfeldt-Jakob disease and Gerstmann-Straussler-Scheinker syndrome	AD	GoF	Moderate	AGCCTCATGGTGGTGGCTGGGGGC	Coding Exon 2	chr20	4699397	4699493	4.0	5.0	True	PRNP:60-91	polyG (16/32)		SEG_intermediate|PRNP|50-94	CAST|PRNP|29-94	fLPS_strict|PRNP|29-94
+FAME8_RAI1	RAI1	Familial adult myoclonic epilepsy type 8	AD	Unknown	Limited	TTTCA	Intron 4	chr17	17808358	17808460		9.0	False						
+FAME7_RAPGEF2	RAPGEF2	Familial adult myoclonic epilepsy type 7	AD	GoF?	Limited	TTTCA	Intron 14	chr4	159342526	159342618		60.0	False						
+CANVAS_RFC1	RFC1	Cerebellar ataxia, neuropathy, and vestibular areflexia syndrome	AR	LoF	Definitive	CCCTT	Intron 2	chr4	39348424	39348483	11.0	400.0	False						
+OPDM4_RILPL1	RILPL1	Oculopharyngodistal myopathy type 4	AD	GoF	Moderate	CCG	5' UTR	chr12	123533720	123533750	16.0	120.0	False						
+CCD_RUNX2	RUNX2	Cleidocranial dysplasia	AD	LoF	Definitive	GCN	Coding Exon 3	chr6	45422750	45422801	17.0	20.0	True	RUNX2:73-89	polyA (17/17)	SEG_strict|RUNX2|47-89	SEG_intermediate|RUNX2|47-89	CAST|RUNX2|49-90	fLPS_strict|RUNX2|73-89
+FAME1_SAMD12	SAMD12	Familial adult myoclonic epilepsy type 1	AD	GoF?	Definitive	TTTCA	Intron 4/4	chr8	118366812	118366918		105.0	False						
+XLID_SOX3	SOX3	X-linked intellectual developmental disorder with isolated growth hormone deficiency; X-linked panhypopituitarism (PHPX)	XR	LoF	Limited	GCN	Coding Exon 1	chrX	140504316	140504361	15.0	22.0	True	SOX3:234-248	polyA (15/15)	SEG_strict|SOX3|234-248	SEG_intermediate|SOX3|234-248	CAST|SOX3|233-393	fLPS_strict|SOX3|234-248
+FAME2_STARD7	STARD7	Familial adult myoclonic epilepsy 2	AD	GoF?	Strong	TTTCA	Intron 1	chr2	96197066	96197124		274.0	False						
+XDP_TAF1	TAF1	X-linked dystonia-parkinsonism (XDP) a.k.a. Dystonia 3, torsion, X-linked (DYT3)	XR	LoF	Definitive	AGAGGG	Intron 32	chrX	71453054	71453131		35.0	False						
+OPDM_TBC1D7	TBC1D7	Oculopharyngodistal myopathy	AD	GoF	Provisional	CGG	5' UTR	chr6	13328476	13328603	60.0	83.0	False						
+SCA17_TBP	TBP	Spinocerebellar ataxia type 17	AD	LoF/GoF	Definitive	CAG	Coding Exon 3	chr6	170561906	170562017	40.0	49.0	True	TBP:57-94	polyQ (37/38)	SEG_strict|TBP|55-95	SEG_intermediate|TBP|55-112	CAST|TBP|53-125	fLPS_strict|TBP|55-101
+TOF_TBX1	TBX1	Tetralogy of Fallot	AD	LoF/GoF	Limited	GCN	Coding Exon 9	chr22	19766762	19766807	15.0	25.0	True	TBX1:471-485	polyA (15/15)	SEG_strict|TBX1|471-485	SEG_intermediate|TBX1|456-496	CAST|TBX1|468-494	fLPS_strict|TBX1|359-485
+FECD3_TCF4	TCF4	Fuchs endothelial corneal dystrophy 3	AD	GoF	Definitive	CTG	Intron 1	chr18	55586153	55586229	39.0	51.0	False						
+SCA51_THAP11	THAP11	Spinocerebellar ataxia 51	AD	GoF	Definitive	CAG	Coding Exon 1	chr16	67842862	67842950	38.0	45.0	True	THAP11:103-132	polyQ (29/30)	SEG_strict|THAP11|104-132	SEG_intermediate|THAP11|104-132	CAST|THAP11|101-221	fLPS_strict|THAP11|83-132
+FAME6_TNRC6A	TNRC6A	Familial adult myoclonic epilepsy type 6	AD	GoF?	Limited	TTTCA	Intron 1/23	chr16	24613438	24613532		1100.0	False						
+CPUM_TYMS	TYMS	Congenital Progressive Universal Melanosis	AR	LoF	Limited	ACCATC	Intron 3	chr18	666891	667632	172.0	210.0	False						
+HMNR7_VWA1	VWA1	Neuronopathy, distal hereditary motor, autosomal recessive 7	AR	LoF	Definitive	AGCGGCGCGG	Coding Exon 1	chr1	1435798	1435818	2.0		True	VWA1:17-24	polyA (2/8)				
+DBQD2_XYLT1	XYLT1	Baratela-Scott Syndrome/Desbuquois dysplasia 2	AR	LoF	Moderate	CGG	5' promoter region. Note, it can also be annotated coding or intronic depending on the reference, due to missing sequences in some reference genomes.	chr16	17470907	17470922	20.0	72.0	False						
+FAME4_YEATS2	YEATS2	Familial adult myoclonic epilepsy 4	AD	GoF?	Limited	TTTCA	Intron 1	chr3	183712187	183712226		1000.0	False						
+SCA4_ZFHX3	ZFHX3	Spinocerebellar ataxia 4	AD	GoF?	Definitive	CGG	Coding, Last Exon (exon number is transcript dependent)	chr16	72787694	72787758	26.0	46.0	True	ZFHX3:3506-3527	polyG (20/22)	SEG_strict|ZFHX3|3507-3528	SEG_intermediate|ZFHX3|3507-3528	CAST|ZFHX3|3507-3528	fLPS_strict|ZFHX3|3507-3527
+HPE5_ZIC2	ZIC2	Holoprosencephaly-5	AD	LoF	Definitive	GCN	Coding Exon 3	chr13	99985448	99985494	15.0	25.0	True	ZIC2:456-471	polyA (15/16)	SEG_strict|ZIC2|456-470	SEG_intermediate|ZIC2|456-522	CAST|ZIC2|375-526	fLPS_strict|ZIC2|456-470
+VACTERLX_ZIC3	ZIC3	X-linked VACTERL syndrome	XR	Unknown	Limited	GCN	Coding Exon 1	chrX	137566826	137566856	10.0	12.0	True	ZIC3:46-55	polyA (10/10)		SEG_intermediate|ZIC3|46-63	CAST|ZIC3|46-152	fLPS_strict|ZIC3|46-55
+FRA7A_ZNF713	ZNF713	Autism spectrum disorder associated with fragile site FRA7A	AD	LoF	Limited	CGG	Intron 1	chr7	55887600	55887639	22.0	450.0	False						

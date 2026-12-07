@@ -1,0 +1,16 @@
+SEG_strict	SEG_intermediate	CAST	fLPS_strict	residues
+True	False	False	False	32
+False	True	False	False	8184
+True	True	False	False	475
+False	False	True	False	1197784
+True	False	True	False	27
+False	True	True	False	10237
+True	True	True	False	1721
+False	False	False	True	936452
+True	False	False	True	3
+False	True	False	True	20085
+True	True	False	True	2061
+False	False	True	True	804371
+True	False	True	True	37
+False	True	True	True	137551
+True	True	True	True	53997

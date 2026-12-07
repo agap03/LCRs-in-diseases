@@ -1,0 +1,16 @@
+SEG_strict	SEG_intermediate	CAST	fLPS_strict	variants
+True	False	False	False	0
+False	True	False	False	3093
+True	True	False	False	182
+False	False	True	False	386537
+True	False	True	False	3
+False	True	True	False	3576
+True	True	True	False	649
+False	False	False	True	306486
+True	False	False	True	0
+False	True	False	True	7243
+True	True	False	True	855
+False	False	True	True	270310
+True	False	True	True	6
+False	True	True	True	51479
+True	True	True	True	26445

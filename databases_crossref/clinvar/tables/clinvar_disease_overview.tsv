@@ -1,0 +1,7 @@
+class_group	variants	with_named_disease	distinct_diseases	pct_with_named_disease
+VUS	2225948	651645	13323	29.3
+B/LB	859637	460147	11621	53.5
+P/LP	277425	231084	14255	83.3
+conflicting	157095	136890	11321	87.1
+other	1216	1213	994	99.8
+all	3521321	1480979	20772	42.1

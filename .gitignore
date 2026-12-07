@@ -1,0 +1,3 @@
+# large data (over GitHub 100 MB limit), regenerate with map_clinvar.py
+databases_crossref/clinvar/data/clinvar_mane_variants.tsv
+__pycache__/
